@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liebreich-bfsg/statement",
+	"version": "1.0.0",
+	"title": "BFSG & EAA Accessibility Statement",
+	"category": "widgets",
+	"icon": "shield-alt",
+	"description": "Displays an honest, scan-driven DE/EN/FR Barrierefreiheitserklärung (§ 14 BFSG / EU EAA).",
+	"keywords": [ "bfsg", "eaa", "wcag", "accessibility", "barrierefreiheit" ],
+	"textdomain": "liebreich-bfsg-proof",
+	"attributes": {
+		"lang": {
+			"type": "string",
+			"default": "de",
+			"enum": [ "de", "en", "fr" ]
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "php_file_count": 17,
+  "php_lint_failures": [],
+  "php_lint_results": [
+    {
+      "file": "admin/class-lbfsg-admin.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/admin/class-lbfsg-admin.php"
+    },
+    {
+      "file": "admin/views/dashboard.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/admin/views/dashboard.php"
+    },
+    {
+      "file": "admin/views/report-a4.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/admin/views/report-a4.php"
+    },
+    {
+      "file": "blocks/statement/editor.asset.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/blocks/statement/editor.asset.php"
+    },
+    {
+      "file": "blocks/statement/render.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/blocks/statement/render.php"
+    },
+    {
+      "file": "includes/class-lbfsg-color.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-color.php"
+    },
+    {
+      "file": "includes/class-lbfsg-cron.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-cron.php"
+    },
+    {
+      "file": "includes/class-lbfsg-license.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-license.php"
+    },
+    {
+      "file": "includes/class-lbfsg-plugin.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-plugin.php"
+    },
+    {
+      "file": "includes/class-lbfsg-proof.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-proof.php"
+    },
+    {
+      "file": "includes/class-lbfsg-rest.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-rest.php"
+    },
+    {
+      "file": "includes/class-lbfsg-rules.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-rules.php"
+    },
+    {
+      "file": "includes/class-lbfsg-scanner.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-scanner.php"
+    },
+    {
+      "file": "includes/class-lbfsg-statement.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/includes/class-lbfsg-statement.php"
+    },
+    {
+      "file": "liebreich-bfsg-proof.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/liebreich-bfsg-proof.php"
+    },
+    {
+      "file": "tests/run_tests.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/tests/run_tests.php"
+    },
+    {
+      "file": "uninstall.php",
+      "rc": 0,
+      "output": "No syntax errors detected in /content/work_wp_bfsg/wp_bfsg_proof/uninstall.php"
+    }
+  ],
+  "run_tests_rc": 0,
+  "run_tests_tail": "[PASS] csv_neutralizes_bom_nbsp\n[PASS] csv_neutralizes_multiline_dde\n[PASS] csv_neutralizes_leading_newline\n[PASS] block_editor_asset_declares_deps\n[PASS] keypair_initial_create_succeeds\n[PASS] keypair_replay_fails_closed\n[PASS] keypair_original_preserved_on_replay\n[PASS] keypair_explicit_force_rotate_succeeds\n[PASS] ssrf_dns_false_fails_closed\n[PASS] ssrf_dns_empty_fails_closed\n[PASS] ssrf_dns_private_ip_blocked\n[PASS] ssrf_dns_public_ip_allowed\n[PASS] ssrf_blocks_https_to_http_downgrade_nondefault_port\n[PASS] nested_doctype_sanitized_cleanly\n[PASS] malformed_doctype_returns_scan_error\n[PASS] focus_box_shadow_before_outline_none_passes\n[PASS] focus_box_shadow_none_still_flagged\n[PASS] focus_box_shadow_none_important_flagged\n[PASS] inline_style_outline_none_box_shadow_none_flagged\n[PASS] inline_style_outline_none_visible_box_shadow_passes\n[PASS] inline_style_outline_none_zero_box_shadow_flagged\n[PASS] uninstall_removes_lbfsg_options\n[PASS] uninstall_keeps_unrelated_option\n\nSUMMARY: 108 passed, 0 failed."
+}

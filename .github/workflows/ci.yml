@@ -1,0 +1,50 @@
+name: CI (PHP 8.3 + Node 20 + Static Security)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  php-and-security:
+    name: PHP 8.3 Lint, Runtime Suite (110 Tests) & Security Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.3 with ext-dom, ext-libxml, ext-mbstring, ext-sodium
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, libxml, mbstring, sodium
+          coverage: none
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: PHP 8.3 syntax lint (all .php files)
+        run: |
+          php -v
+          count=0
+          while IFS= read -r -d '' f; do
+            php -l "$f"
+            count=$((count + 1))
+          done < <(find . -name '*.php' -not -path './.git/*' -print0 | sort -z)
+          echo "Linted ${count} PHP files cleanly."
+          test "${count}" -eq 17
+
+      - name: Run standalone PHP 8.3 runtime test suite (110 tests)
+        run: php tests/run_tests.php
+
+      - name: Run JavaScript security & WCAG contrast tests
+        run: node --test tests/test_js_utils.mjs
+
+      - name: Run deep static PHP & WordPress.org compliance audit
+        run: python3 tests/validate_php_static.py
